@@ -10,8 +10,8 @@
 Hyper Gaming 2027 - top gaming software, boosters and performance tools - 2027 edition.
 
 ## Repositories
-- [Hyper-Valorant-2027](https://github.com/Hyper-Gaming-2027/Hyper-Valorant-2027)
-- [Hyper-Fortnite-2027](https://github.com/Hyper-Gaming-2027/Hyper-Fortnite-2027)
+- [Hyper-EA-Sports-FC-2027](https://github.com/Hyper-Gaming-2027/Hyper-EA-Sports-FC-2027)
+- [Hyper-NBA-2K26-2027](https://github.com/Hyper-Gaming-2027/Hyper-NBA-2K26-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
